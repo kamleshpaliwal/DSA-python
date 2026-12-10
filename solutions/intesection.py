@@ -4,9 +4,7 @@ class Solution:
         n = len(arr2)
         i, j = 0, 0
         result = []
-        print("mmmmmm", m, n)
         while i < m and j < n:
-            print("arr[i]", arr1[i], arr2[j])
             if arr1[i] < arr2[j]:
                 i += 1
             elif arr1[i] > arr2[j]:
